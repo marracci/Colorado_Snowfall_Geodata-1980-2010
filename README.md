@@ -1,15 +1,26 @@
 # COLORADO 30yr snowfall geodata:
 # 1980-2010
 
-This is a geodata repository containing shapefiles and maps [image, kmz, pdf] supporting the publication below.
-NOTE: refer to <b>README text files</b> in each /geodata/shp/ directory for descriptions of attributes.
+This is a geodata repository containing shapefiles and maps [image, kmz, pdf] supporting the following publication:
 
+<a href="http://arc.lib.montana.edu/snow-science/objects/ISSW14_paper_P1.15.pdf" target="_blank"><b>Climate-Scale Maps of Cold-Season Precipitation in the Mountainous Areas of Colorado for Operational Forecasting Applications</b></a>
+
+
+## Key Geodata Files and Final Publication
+| ISSW 2014 Paper     | [PDF](http://arc.lib.montana.edu/snow-science/objects/ISSW14_paper_P1.15.pdf) |     |
+| 30yr Mean Snowfall  | [SHP](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/geodata/shp/30-yr_mean_snowfall) | [KMZ](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/blob/master/kmz/final/_1980-2010%20Cold%20Season%20Snowfall%20-%2030-yr%20Mean.kmz) |
+| 30yr Total Snowfall | [SHP](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/geodata/shp/30-yr_total_snowfall) | [KMZ](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/blob/master/kmz/final/_1980-2010%20Cold-Season%20Snowfall%20-%2030-yr%20Total.kmz) |
+| Seasonal Snowfall   | [SHP](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/geodata/shp/seasonal_snowfall) | [KMZ](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/kmz/final/Seasonal) |
 
 Download the <a href="https://1drv.ms/b/s!AkYEClXh31wagup1WzHME77kkqYTZg" target="blank">Full Mapbook</a>.
 
-<a href="http://arc.lib.montana.edu/snow-science/objects/ISSW14_paper_P1.15.pdf" target="_blank">Climate-Scale Maps of Cold-Season Precipitation in the Mountainous Areas of Colorado for Operational Forecasting Applications</a>
+NOTE: refer to <b>README text files</b> in each `/geodata/shp/` directory for descriptions of snowfall data attributes.
 
-<b>Proceedings:</b> International Snow Science Workshop 2014 Proceedings, Banff, Canada<br>
+-------------------------
+
+## Publication Details
+
+<b>Proceedings:</b> <i>International Snow Science Workshop 2014</i> Proceedings, Banff, Canada<br>
 <b>Authors:</b><br>
 B.J. Marraccini  [ PeakGIS LLC, Eldorado Springs, CO, USA ]<br>
 Brian Lazar  [ Colorado Avalanche Information Center, Boulder, CO, USA ]<br>
