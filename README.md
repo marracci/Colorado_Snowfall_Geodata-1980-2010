@@ -1,7 +1,7 @@
 # COLORADO 30yr snowfall geodata:
 # 1980-2010
 
-![snowfall-study-header-image](/Colorado_Snowfall_Geodata-1980-2010/snowfall-study-header-img.png)
+![snowfall-study-header-image](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/blob/master/snowfall-study-header-img.png)
 
 This is a geodata repository containing shapefiles and maps [image, kmz, pdf] supporting the following publication:
 
