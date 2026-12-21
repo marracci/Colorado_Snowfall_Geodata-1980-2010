@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="{{ site.lang | default: "en-US" }}">
+  <head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="icon" type="image/x-icon" href="{{ site.main_site_url }}/favico.ico">
+
+{% seo %}
+    <!-- Shared stylesheet: the main site's compiled CSS, so styling lives in one place -->
+    <link rel="stylesheet" href="{{ site.main_site_url }}/assets/css/style.css">
+  </head>
+  <body>
+    <div class="wrapper">
+      <header>
+        <h1><a href="{{ site.main_site_url }}/">{{ site.main_site_title }}</a></h1>
+
+        <p>{{ site.main_site_description }}</p>
+
+        <p class="view">
+          <i>Bouncing between information systems, photography and outdoor adventures.</i>
+          <br><br><img src="{{ site.main_site_url }}/images/location-icon.png.jpeg" width="15" height="15" alt="">&nbsp;&nbsp;Washington State
+
+          <br>------------<br>
+          <b><h4><a href="{{ site.main_site_url }}/">Home</a></h4></b>
+          <img src="{{ site.main_site_url }}/images/blog.jpeg" width="15" height="15" alt="">&nbsp;&nbsp;<a href="{{ site.main_site_url }}/blog">Essays and Notes</a>
+          <br>
+          <img src="{{ site.main_site_url }}/images/GitHub_Invertocat_Logo.svg.png" width="15" height="15" alt="">&nbsp;&nbsp;<a href="{{ site.github.owner_url }}">GitHub Profile</a>
+          <br>
+          <img src="{{ site.main_site_url }}/images/file-icon.png" width="15" height="15" alt="">&nbsp;&nbsp;<a href="{{ site.main_site_url }}/cv">Resume / CV</a>
+          <br>
+          <img src="{{ site.main_site_url }}/images/ico-winter-tree.png" width="15" height="15" alt="">&nbsp;&nbsp;<a href="https://terravisto.com">Photography Portfolio</a>
+          <br>
+          <img src="{{ site.main_site_url }}/sota-near-me/css/favicon.png" width="15" height="15" alt="">&nbsp;&nbsp;<a href="{{ site.main_site_url }}/sota-near-me">SOTA Near Me</a>
+          <br>
+          <img src="{{ site.main_site_url }}/images/400x400ia-75.png" width="15" height="15" alt="">&nbsp;&nbsp;<a href="https://peakbagger.com/climber/ClimbListC.aspx?cid=1075&u=ft&j=-1&y=9999&sort=ascentdated">My Ascent List</a>
+          <br>
+        </p>
+
+        <p class="view"><a href="{{ site.github.repository_url }}">View the Project on GitHub <small>{{ site.github.repository_nwo }}</small></a></p>
+      </header>
+      <section>
+
+      {{ content }}
+
+      </section>
+      <footer>
+        <p>
+        <br>
+        <small>Data and maps by B.J. Marraccini, B. Lazar and E. Greene, licensed <a href="http://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>.</small>
+        <br>----------<br>
+          <small>Hosted on GitHub Pages &mdash; Theme by <a href="https://github.com/orderedlist">orderedlist</a></small>
+        </p>
+      </footer>
+    </div>
+  </body>
+</html>
