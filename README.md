@@ -9,7 +9,7 @@ This is a geodata repository containing shapefiles and maps [image, kmz, pdf] su
 ## Key Geodata Files and Final Publication
 
 | ISSW 2014 Paper     | [PDF](http://arc.lib.montana.edu/snow-science/objects/ISSW14_paper_P1.15.pdf) |     |
-|---------------------|-------------------------------------------------------------------------------|-----|
+|---------------------|-------|------|
 | 30yr Mean Snowfall  | [SHP](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/geodata/shp/30-yr_mean_snowfall) | [KMZ](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/blob/master/kmz/final/_1980-2010%20Cold%20Season%20Snowfall%20-%2030-yr%20Mean.kmz) |
 | 30yr Total Snowfall | [SHP](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/geodata/shp/30-yr_total_snowfall) | [KMZ](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/blob/master/kmz/final/_1980-2010%20Cold-Season%20Snowfall%20-%2030-yr%20Total.kmz) |
 | Seasonal Snowfall   | [SHP](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/geodata/shp/seasonal_snowfall) | [KMZ](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/kmz/final/Seasonal) |
@@ -23,12 +23,18 @@ NOTE: refer to <b>README text files</b> in each `/geodata/shp/` directory for de
 ## Publication Details
 
 <b>Proceedings:</b> <i>International Snow Science Workshop 2014</i> Proceedings, Banff, Canada<br>
-<b>Authors:</b><br>
-B.J. Marraccini  [ PeakGIS LLC, Eldorado Springs, CO, USA ]<br>
-Brian Lazar  [ Colorado Avalanche Information Center, Boulder, CO, USA ]<br>
-Ethan Greene  [ Colorado Avalanche Information Center, Boulder, CO, USA ]<br><br>
+<b>Authors:</b>
+<ul>
+	<li>B.J. Marraccini  [ PeakGIS LLC, Eldorado Springs, CO, USA ]</li>
+	<li>Brian Lazar  [ Colorado Avalanche Information Center, Boulder, CO, USA ]</li>
+	<li>Ethan Greene  [ Colorado Avalanche Information Center, Boulder, CO, USA ]</li>
+</ul>
 <b>Date:</b> 2014-09-29<br>
-<b>Abstract:</b> The PRISM precipitation model (v2014Jan) published by the PRISM Climate Group/NACSE provides a gridded (4km spatial resolution) estimate of monthly precipitation (mm) over conterminous United States derived from climate-elevation regressions which are weighted by topographic factors (such as elevation, aspect and terrain shadowing) and nearby weather station data. We have enhanced the PRISM gridded dataset using GIS technology by incorporating point precipitation values from the Colorado Avalanche Information Center's (CAIC) historical database. The data covers the water-year months of November through April, and was collected by ski area operators in Colorado and by the CAIC for highway avalanche forecasting operations. The result is a set of vector shapefiles detailing long-term (1981-2010), cold-season precipitation for the Colorado mountains. The dataset includes mean precipitation values for winter months; variability - % of mean, standard deviation, and identifies outlier events. We used these data to produce a mapset that will help benefit daily weather and avalanche forecasting operations as well as increase our capability to characterize the snow and avalanche climate areas of Colorado.<br><br>
+<b>Abstract:</b> The PRISM precipitation model (v2014Jan) published by the [PRISM Climate Group/NACSE](https://www.prism.oregonstate.edu) provides a gridded (4km spatial resolution) estimate of monthly precipitation (mm) over conterminous United States derived from climate-elevation regressions which are weighted by topographic factors (such as elevation, aspect and terrain shadowing) and nearby weather station data. 
+
+We have enhanced the PRISM gridded dataset using GIS technology by incorporating point precipitation values from the Colorado Avalanche Information Center's [(CAIC)](https://avalanche.state.co.us) historical database. The data covers the water-year months of November through April, and was collected by ski area operators in Colorado and by the CAIC for highway avalanche forecasting operations. 
+
+The result is a set of vector shapefiles detailing long-term (1981-2010), cold-season precipitation for the Colorado mountains. The dataset includes mean precipitation values for winter months; variability - % of mean, standard deviation, and identifies outlier events. We used these data to produce a mapset that will help benefit daily weather and avalanche forecasting operations as well as increase our capability to characterize the snow and avalanche climate areas of Colorado.<br><br>
 <b>Language of Article:</b> English<br>
 
 <b>Keywords:</b> forecasting, precipitation, mapping, snow climate, gis.<br>
