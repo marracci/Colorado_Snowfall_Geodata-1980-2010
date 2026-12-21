@@ -13,7 +13,7 @@ This is a geodata repository containing shapefiles and maps [image, kmz, pdf] su
 Download the <a href="https://1drv.ms/b/c/1a5cdfe1550a0446/UQBGBApV4d9cIIAadbUAAAAAAFsxzBO-5JKmE2Y" target="blank">Full Mapbook</a>.
 
 | Repository          | [Github](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010) |     |      |
-|---------------------|-------|------|
+|---------------------|-------|------|------|
 | ISSW 2014 Paper     | [PDF](https://arc.lib.montana.edu/snow-science/objects/ISSW14_paper_P1.15.pdf) |     |      |
 | Presentation Poster | [PDF](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/blob/master/ISSW2014_2105_Poster.pdf) |      |      |
 | 30yr Mean Snowfall  | [PDF](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/blob/master/pdf/30-yr_Maps/Mean_Snowfall_Mountains_1980-2010.pdf) | [SHP](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/geodata/shp/30-yr_mean_snowfall) | [KMZ](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/blob/master/kmz/final/_1980-2010%20Cold%20Season%20Snowfall%20-%2030-yr%20Mean.kmz) |
@@ -34,7 +34,7 @@ NOTE: refer to <b>README text files</b> in [/geodata/shp/](https://github.com/ma
 	<li>Ethan Greene  [ Colorado Avalanche Information Center, Boulder, CO, USA ]</li>
 </ul>
 <b>Date:</b> 2014-09-29<br>
-<b>Abstract:</b> The PRISM precipitation model (v2014Jan) published by the [PRISM Climate Group/NACSE](https://www.prism.oregonstate.edu) provides a gridded (4km spatial resolution) estimate of monthly precipitation (mm) over conterminous United States derived from climate-elevation regressions which are weighted by topographic factors (such as elevation, aspect and terrain shadowing) and nearby weather station data. 
+<b>Abstract:</b> The PRISM precipitation model (v2014Jan) published by the [PRISM Climate Group](https://www.prism.oregonstate.edu) at Oregon State University provides a gridded (4km spatial resolution) estimate of monthly precipitation (mm) over conterminous United States derived from climate-elevation regressions which are weighted by topographic factors (such as elevation, aspect and terrain shadowing) and nearby weather station data. 
 
 We have enhanced the PRISM gridded dataset using GIS technology by incorporating point precipitation values from the [Colorado Avalanche Information Center's](https://avalanche.state.co.us) (CAIC) historical database. The data covers the water-year months of November through April, and was collected by ski area operators in Colorado and by the CAIC for highway avalanche forecasting operations. 
 
