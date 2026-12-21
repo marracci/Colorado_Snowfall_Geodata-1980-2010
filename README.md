@@ -7,7 +7,9 @@ This is a geodata repository containing shapefiles and maps [image, kmz, pdf] su
 
 
 ## Key Geodata Files and Final Publication
+
 | ISSW 2014 Paper     | [PDF](http://arc.lib.montana.edu/snow-science/objects/ISSW14_paper_P1.15.pdf) |     |
+|---------------------|-------------------------------------------------------------------------------|-----|
 | 30yr Mean Snowfall  | [SHP](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/geodata/shp/30-yr_mean_snowfall) | [KMZ](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/blob/master/kmz/final/_1980-2010%20Cold%20Season%20Snowfall%20-%2030-yr%20Mean.kmz) |
 | 30yr Total Snowfall | [SHP](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/geodata/shp/30-yr_total_snowfall) | [KMZ](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/blob/master/kmz/final/_1980-2010%20Cold-Season%20Snowfall%20-%2030-yr%20Total.kmz) |
 | Seasonal Snowfall   | [SHP](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/geodata/shp/seasonal_snowfall) | [KMZ](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/kmz/final/Seasonal) |
