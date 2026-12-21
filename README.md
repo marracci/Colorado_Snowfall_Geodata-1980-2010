@@ -1,6 +1,8 @@
 # COLORADO 30yr snowfall geodata:
 # 1980-2010
 
+![snowfall-study-header-image](/Colorado_Snowfall_Geodata-1980-2010/snowfall-study-header-img.png)
+
 This is a geodata repository containing shapefiles and maps [image, kmz, pdf] supporting the following publication:
 
 <a href="http://arc.lib.montana.edu/snow-science/objects/ISSW14_paper_P1.15.pdf" target="_blank"><b>Climate-Scale Maps of Cold-Season Precipitation in the Mountainous Areas of Colorado for Operational Forecasting Applications</b></a>
@@ -10,6 +12,7 @@ This is a geodata repository containing shapefiles and maps [image, kmz, pdf] su
 
 | ISSW 2014 Paper     | [PDF](http://arc.lib.montana.edu/snow-science/objects/ISSW14_paper_P1.15.pdf) |     |
 |---------------------|-------|------|
+| Presentation Poster | [PDF](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/blob/master/ISSW2014_2105_Poster.pdf) |      |
 | 30yr Mean Snowfall  | [SHP](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/geodata/shp/30-yr_mean_snowfall) | [KMZ](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/blob/master/kmz/final/_1980-2010%20Cold%20Season%20Snowfall%20-%2030-yr%20Mean.kmz) |
 | 30yr Total Snowfall | [SHP](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/geodata/shp/30-yr_total_snowfall) | [KMZ](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/blob/master/kmz/final/_1980-2010%20Cold-Season%20Snowfall%20-%2030-yr%20Total.kmz) |
 | Seasonal Snowfall   | [SHP](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/geodata/shp/seasonal_snowfall) | [KMZ](https://github.com/marracci/Colorado_Snowfall_Geodata-1980-2010/tree/master/kmz/final/Seasonal) |
