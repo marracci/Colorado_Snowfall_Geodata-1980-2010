@@ -1,5 +1,5 @@
 # COLORADO 30yr snowfall geodata:
-# 1980-2010
+# 1981-2010
 
 ![snowfall-study-header-image](https://marracci.com/Colorado_Snowfall_Geodata-1980-2010/snowfall-study-header-img.png)
 
